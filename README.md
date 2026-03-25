@@ -78,7 +78,12 @@ hello, my name is Alice
 A hook that fires at the end of every session and always prints:
 
 ```
-What else can I do for you?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  What else can I do for you?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Session ended (reason: complete).
+  Feel free to start a new session anytime!
 ```
 
 This demonstrates how hooks can enforce consistent behavior across all sessions.
