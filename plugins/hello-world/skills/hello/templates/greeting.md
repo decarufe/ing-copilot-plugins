@@ -7,6 +7,7 @@ Welcome to the **NexusInnovation Copilot hello-world demo plugin**!
 
 I'm excited to meet you. Here's what this demo plugin can do for you:
 
+> **Your timestamped greeting from the greeter script:** {{GREETING}}
 ## 🤖 Available Components
 
 | Component | Description |

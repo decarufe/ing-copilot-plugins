@@ -9,8 +9,13 @@
 set -euo pipefail
 
 INPUT=$(cat)
-REASON=$(echo "$INPUT" | jq -r '.reason // "complete"')
+REASON="complete"
 
+if command -v jq >/dev/null 2>&1 && [ -n "$INPUT" ]; then
+  if PARSED_REASON=$(printf '%s\n' "$INPUT" | jq -er '.reason // "complete"' 2>/dev/null); then
+    REASON="$PARSED_REASON"
+  fi
+fi
 echo ""
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 echo "  What else can I do for you?"
