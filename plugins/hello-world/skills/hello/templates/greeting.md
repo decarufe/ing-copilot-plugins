@@ -2,6 +2,9 @@
 
 Welcome to the **NexusInnovation Copilot hello-world demo plugin**!
 
+> **Your personalized greeting:**
+> {{GREETING}}
+
 I'm excited to meet you. Here's what this demo plugin can do for you:
 
 ## 🤖 Available Components

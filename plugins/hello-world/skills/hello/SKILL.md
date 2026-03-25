@@ -15,12 +15,14 @@ from the user with a personalized, friendly welcome message.
 When this skill is triggered:
 
 1. Read the user's name from the prompt if provided, otherwise ask for it.
-2. Run the greeting script to generate a personalized welcome message:
+2. Run the greeting script to generate a personalized welcome message and capture its output:
    ```
    bash ./scripts/greet.sh "<user_name>"
    ```
 3. Use the response template located at `./skills/hello/templates/greeting.md` to format
-   the final response — replace `{{NAME}}` with the user's actual name.
+   the final response:
+   - Replace `{{NAME}}` with the user's actual name.
+   - Replace `{{GREETING}}` with the full output captured from the greeting script above.
 4. Present the rendered template output to the user.
 
 ## Trigger Examples
@@ -32,6 +34,6 @@ When this skill is triggered:
 
 ## Notes
 
-- The greeting script (`scripts/greet.sh`) generates a timestamped welcome message.
-- The template (`skills/hello/templates/greeting.md`) provides consistent formatting.
+- The greeting script (`scripts/greet.sh`) generates a timestamped welcome message — its full output is placed in the `{{GREETING}}` placeholder of the template.
+- The template (`skills/hello/templates/greeting.md`) provides consistent formatting with two placeholders: `{{NAME}}` and `{{GREETING}}`.
 - This skill is intentionally simple to serve as a clear, understandable demo.
