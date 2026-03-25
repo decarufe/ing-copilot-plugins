@@ -7,9 +7,9 @@ $reason = "complete"
 $rawInput = [Console]::In.ReadToEnd()
 if (-not [string]::IsNullOrWhiteSpace($rawInput)) {
     try {
-        $input = $rawInput | ConvertFrom-Json
-        if ($input -and $input.reason) {
-            $reason = $input.reason
+        $parsed = $rawInput | ConvertFrom-Json
+        if ($parsed -and $parsed.reason) {
+            $reason = $parsed.reason
         }
     } catch {
         # Leave $reason as the default on parse failure
