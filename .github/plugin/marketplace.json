@@ -1,0 +1,21 @@
+{
+  "name": "ing-copilot-plugins",
+  "metadata": {
+    "description": "ING Copilot plugins for GitHub Copilot CLI",
+    "version": "1.0.0"
+  },
+  "owner": {
+    "name": "NexusInnovation",
+    "email": "copilot-plugins@nexusinnovation.com"
+  },
+  "plugins": [
+    {
+      "name": "hello-world",
+      "source": "./plugins/hello-world",
+      "description": "A hello-world demo plugin demonstrating agents, skills, hooks, and MCP server integration.",
+      "version": "1.0.0",
+      "keywords": ["demo", "hello-world", "getting-started"],
+      "license": "MIT"
+    }
+  ]
+}

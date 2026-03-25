@@ -1,0 +1,15 @@
+{
+  "name": "hello-world",
+  "description": "A hello-world demo plugin demonstrating agents, skills, hooks, and MCP server integration for GitHub Copilot CLI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "NexusInnovation",
+    "email": "copilot-plugins@nexusinnovation.com"
+  },
+  "license": "MIT",
+  "keywords": ["demo", "hello-world", "getting-started", "context7"],
+  "agents": "agents/",
+  "skills": "skills/",
+  "hooks": "hooks.json",
+  "mcpServers": ".mcp.json"
+}
